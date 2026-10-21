@@ -1,34 +1,10 @@
 Caso A: Intercambio de Apuntadores
-ESTADO INICIAL:
-[ Direccion: 0x100 ]            [ Direccion: 0x200 ]
-+--------------------+          +--------------------+
-|   jennie (Idol)    |          |    rose (Idol)     |
-| Popularidad: 50    |          | Popularidad: 45    |
-| Energia: 100       |          | Energia: 100       |
-+--------------------+          +--------------------+
-         ^                               ^
-         |                               |
-    (0x100)                         (0x200)
-+--------------------+          +--------------------+
-|    turno (pTR)     |          |     otra (PTR)     |
-+--------------------+          +--------------------+
 
 
-DESPUÉS DEL INTERCAMBIO (aux = turno; turno = otra; otra = aux;):
-[ Direccion: 0x100 ]            [ Direccion: 0x200 ]
-+--------------------+          +--------------------+
-|   jennie (Idol)    |          |    rose (Idol)     |
-| Popularidad: 50    |          | Popularidad: 45    |
-| Energia: 100       |          | Energia: 100       |
-+--------------------+          +--------------------+
-         ^                               ^
-          \                             /
-           \                           /
-            \                         /
-    (0x100)  \                       /  (0x200)
-+--------------------+          +--------------------+
-|     otra (PTR)     |          |    turno (PTR)     |
-+--------------------+          +--------------------+
+<img width="1408" height="768" alt="diagrama de cajas" src="https://github.com/user-attachments/assets/159f13cf-519c-420f-a03e-6d2c3b6894d0" />
+
+
+
 
 En este enfoque NO se mueven ni se copian las integrantes en memoria. Únicamente cambian las direcciones a las que apuntan las variables turno y otra.
 
