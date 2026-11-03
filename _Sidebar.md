@@ -25,3 +25,7 @@
   * **Sprint 3 - Manager Kpop**
 
   * **Sprint 4 - Manager Kpop**
+
+[PSP_0_Registro_de_tiempos.docx](https://github.com/user-attachments/files/34302666/PSP_0_Registro_de_tiempos.docx)
+[PSP_1_Estimacion_Manager_Grupo_Musical(3).docx](https://github.com/user-attachments/files/34302672/PSP_1_Estimacion_Manager_Grupo_Musical.3.docx)
+[Codigo comppleto.txt](https://github.com/user-attachments/files/34302675/Codigo.comppleto.txt)
