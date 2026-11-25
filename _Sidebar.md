@@ -31,8 +31,9 @@
 [Codigo comppleto.txt](https://github.com/user-attachments/files/34302675/Codigo.comppleto.txt)
 
 
-****PRACTICA 3****
-Sprint 1
+* ****PRACTICA 3****.
+
+* Sprint 1
 Backlog del Sprint 1
 HU-01 (Modelado y memoria): Como desarrollador, quiero definir al menos tres struct relacionados (Criatura, Experimento, Laboratorio) y administrar arreglos dinámicos con malloc, realloc y free (con apuntadores y validación de NULL), para almacenar especímenes de tamaño variable sin fugas de memoria.
 
@@ -49,11 +50,11 @@ Permite consultar el estado ([ACTIVO] o [LIBERADO]), atributos, habilidades, deb
 
 Garantiza la liberación completa de memoria al finalizar mediante lab_destruir.
 
-***DIAGRAMA DE FLUJO SPRINT 1***
+* ***DIAGRAMA DE FLUJO SPRINT 1***
 
 [Sprint.1-.Proyecto.pdf](https://github.com/user-attachments/files/35387842/Sprint.1-.Proyecto.pdf)
 
-***SPRINT 2***
+* ***SPRINT 2***
 Backlog del Sprint 2
 HU-04 (Cruza de especímenes): Como científico, quiero combinar características de dos criaturas existentes para generar un nuevo espécimen mutado, para probar combinaciones impredecibles.
 
@@ -70,11 +71,11 @@ Registre automáticamente el evento de combinación en el historial de experimen
 
 Evalúa a un espécimen activo frente a una dificultad (1 a 10) usando lab_puntuacion, compara el resultado contra meta = 20 + (dificultad * 2), actualiza victorias o derrotas y guarda el resultado en historial
 
-***DIAGRAMA DE FLUJO SPRINT 2***
+* ***DIAGRAMA DE FLUJO SPRINT 2***
 
 [Sprint.2.-.Proyecto.2.pdf](https://github.com/user-attachments/files/35388108/Sprint.2.-.Proyecto.2.pdf)
 
-***SPRINT 3***
+* ***SPRINT 3***
 Backlog del Sprint 3
 HU-07 (Historial de eventos): Como científico, quiero registrar mutaciones, pruebas y especímenes liberados en la bitácora del laboratorio y consultarla, para mantener la trazabilidad de la actividad.
 
@@ -93,11 +94,11 @@ Muestra el historial completo de experimentos realizados durante la sesión o re
 
 Al elegir salir (0), guarda el estado actualizado en laboratorio.txt y libera toda la memoria dinámica antes de terminar.
 
-***DIAGRAMA DE FLUJO SPRINT 3***
+* ***DIAGRAMA DE FLUJO SPRINT 3***
 
 [Sprint.3.-.Proyecto.pdf](https://github.com/user-attachments/files/35388289/Sprint.3.-.Proyecto.pdf)
 
-***PUEBAS DE TERMINAL***
+* ***PUEBAS DE TERMINAL***
 <img width="1600" height="787" alt="proyecto 1" src="https://github.com/user-attachments/assets/2c5b8102-0d6d-4a3c-8158-2e648e4c8266" />
 
 <img width="1567" height="925" alt="proyecto 2" src="https://github.com/user-attachments/assets/e7223a35-2073-49e8-ba8d-65054f043823" />
