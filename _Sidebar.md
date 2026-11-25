@@ -31,7 +31,7 @@
 [Codigo comppleto.txt](https://github.com/user-attachments/files/34302675/Codigo.comppleto.txt)
 
 
-* ****PRACTICA 3****.
+* ****PROYECTO****.
 
 * Sprint 1
 Backlog del Sprint 1
