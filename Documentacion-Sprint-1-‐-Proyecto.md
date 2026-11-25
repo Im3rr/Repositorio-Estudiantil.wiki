@@ -20,5 +20,6 @@ Garantiza la liberación completa de memoria al finalizar mediante lab_destruir.
 
 [Sprint 1- Proyecto.pdf](https://github.com/user-attachments/files/35383737/Sprint.1-.Proyecto.pdf)
 
+### Kanban
 
-
+<img width="920" height="478" alt="image" src="https://github.com/user-attachments/assets/e8968680-d46d-4f78-b8ba-c81e6357ddd7" />
