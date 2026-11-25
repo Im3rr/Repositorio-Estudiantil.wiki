@@ -21,3 +21,7 @@ Al elegir salir (0), guarda el estado actualizado en laboratorio.txt y libera to
 ### _**Diagrama de flujo**_
 [Sprint 3 - Proyecto.pdf](https://github.com/user-attachments/files/35384888/Sprint.3.-.Proyecto.pdf)
 
+### kanban
+<img width="917" height="458" alt="image" src="https://github.com/user-attachments/assets/dfbafb78-b3a8-4968-a17c-26791556c6a0" />
+
+
